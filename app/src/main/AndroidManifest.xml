@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Добавляем разрешение на интернет (нужно для загрузки картинок в Firebase) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.User">
+
+        <!-- 1. ГЛАВНАЯ активность (Экран входа) -->
+        <activity
+            android:name=".SignActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 2. Экран загрузки с музыкой и анимацией -->
+        <activity
+            android:name=".LoadedUserDataActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- 3. Главный список пользователей -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- 4. Экран редактирования профиля (из ПЗ16_4) -->
+        <activity
+            android:name=".UserActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- 5. НОВЫЙ ЭКРАН: Чат для отправки картинок (Вариант 15) -->
+        <activity
+            android:name=".ChatActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+    </application>
+
+</manifest>

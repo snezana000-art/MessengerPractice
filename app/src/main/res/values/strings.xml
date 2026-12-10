@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">User</string>
+    <string name="save">Сохранить</string>
+    <string name="nameHint">Имя</string>
+    <string name="stateHint">Статус</string>
+    <string name="ageHint">Возраст</string>
+    <string name="signIn">Вход</string>
+    <string name="loginHint">Логин</string>
+    <string name="passwordHint">Пароль</string>
+    <string name="goSignIn">Войти</string>
+    <string name="NullParametersMessage">Не все поля заполнены!</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
