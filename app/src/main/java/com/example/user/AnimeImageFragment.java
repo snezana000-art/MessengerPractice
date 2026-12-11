@@ -14,13 +14,10 @@ public class AnimeImageFragment extends Fragment {
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
                              Bundle savedInstanceState) {
-        // Подключаем разметку (как setContentView в Activity)
         View rootView = inflater.inflate(R.layout.fragment_anim_image, container, false);
 
-        // Ищем картинку ВНУТРИ этой разметки
         ImageView image = rootView.findViewById(R.id.animeImage);
 
-        // Запускаем анимацию
         if (getContext() != null) {
             Animation animation = AnimationUtils.loadAnimation(getContext(), R.anim.logo_rotate_animation);
             image.startAnimation(animation);

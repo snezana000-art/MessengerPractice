@@ -15,29 +15,24 @@ public class LoadedUserDataActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_loaded_user_data);
 
-        // Музыка
         mediaPlayer = MediaPlayer.create(this, R.raw.loading_music);
         if (mediaPlayer != null) {
             mediaPlayer.setLooping(true);
             mediaPlayer.start();
         }
-
-        // Таймер на 3 секунды (3000 мс)
         new Handler().postDelayed(new Runnable() {
             @Override
             public void run() {
-                // Переходим в MainActivity (к списку пользователей)
                 Intent intent = new Intent(LoadedUserDataActivity.this, MainActivity.class);
                 startActivity(intent);
-                finish(); // Закрываем экран загрузки
+                finish();
             }
-        }, 3000); // 3 секунды задержки
+        }, 3000);
     }
 
     @Override
     protected void onDestroy() {
         super.onDestroy();
-        // Обязательно останавливаем музыку
         if (mediaPlayer != null) {
             mediaPlayer.stop();
             mediaPlayer.release();

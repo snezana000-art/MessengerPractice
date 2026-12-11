@@ -59,10 +59,7 @@ public class SignActivity extends AppCompatActivity {
 
     /** Основной метод входа */
     public void SignIn() {
-        // ВОТ ЗДЕСЬ МЫ ИСПОЛЬЗУЕМ НАШ НОВЫЙ МЕТОД ПРОВЕРКИ С АНИМАЦИЕЙ
         if (EditTextNoNullWithAnimation(LoginTextView) && EditTextNoNullWithAnimation(PasswordTextView)) {
-
-            // Если оба поля не пустые — идем дальше
             final String login = LoginTextView.getText().toString().trim();
             final String password = PasswordTextView.getText().toString().trim();
 
